@@ -15,16 +15,16 @@ I build AI products end to end — from model experiments and LLM agent tooling 
 ## Skills & tools
 
 **Languages**  
-`C++` · `Python` · `JavaScript` · `HTML` · `CSS` · `SQL`
+[`C++`](https://github.com/Billy-06/CPPThreading_N_MultiProcessing) · [`Python`](https://github.com/Billy-06/kazini-cluster) · [`JavaScript`](https://github.com/Billy-06/EmotionDetection) · [`HTML`](https://github.com/Billy-06/turtlers_angular_frontend) · [`CSS`](https://github.com/Billy-06/turtlers_angular_frontend) · [`SQL`](https://github.com/Billy-06/HubitableAPI)
 
 **AI / ML**  
-`PyTorch` · `Computer Vision` · `Weakly Supervised Learning` · `Model Fine-tuning` · `LLM Agents` · `Tool Calling` · `Pydantic` · `LM Studio` · `tiktoken` · `Logfire`
+[`PyTorch`](https://github.com/Billy-06/Personal_CompVis_Projects) · [`Computer Vision`](https://github.com/Billy-06/Personal_CompVis_Projects) · [`Weakly Supervised Learning`](https://github.com/Billy-06/Personal_CompVis_Projects) · [`Model Fine-tuning`](https://github.com/Billy-06/AlphaCLIP_Fork) · [`LLM Agents`](https://github.com/Billy-06/MistralAgent) · [`Tool Calling`](https://github.com/Billy-06/ToolingMistral) · [`Pydantic`](https://github.com/Billy-06/PydanticTesting) · [`LM Studio`](https://github.com/Billy-06/MistralAgent) · [`tiktoken`](https://github.com/Billy-06/PydanticTesting) · [`Logfire`](https://github.com/Billy-06/PydanticTesting)
 
 **Application & infrastructure**  
-`React Native` · `Expo` · `Backend APIs` · `Docker` · `Caddy` · `CI/CD` · `Git` · `Linux` · `DNS` · `TLS` · `EC2`
+[`React Native`](https://github.com/Billy-06/gigz-app) · [`Expo`](https://github.com/Billy-06/gigz-app) · [`Backend APIs`](https://github.com/Billy-06/HubitableAPI) · [`Docker`](https://github.com/Billy-06/kazini-cluster) · [`Caddy`](https://github.com/Billy-06/kazini-cluster) · [`CI/CD`](https://github.com/Billy-06/AzureDepWithGitActions) · [`Git`](https://github.com/Billy-06/kazini-cluster) · [`Linux`](https://github.com/Billy-06/kazini-cluster) · [`DNS`](https://github.com/Billy-06/kazini-cluster) · [`TLS`](https://github.com/Billy-06/kazini-cluster) · [`EC2`](https://github.com/Billy-06/kazini-cluster)
 
 **Data & research**  
-`Data Collection` · `Data Cleaning` · `Experiment Design` · `Model Evaluation` · `Statistical Analysis` · `Relational Databases` · `Kaggle Datasets` · `Research Datasets`
+[`Data Collection`](https://github.com/Billy-06/VCStuff_N_Lead_Generation) · [`Data Cleaning`](https://github.com/Billy-06/bm25_ir_testing) · [`Experiment Design`](https://github.com/Billy-06/bm25_ir_testing) · [`Model Evaluation`](https://github.com/Billy-06/bm25_ir_testing) · [`Statistical Analysis`](https://github.com/Billy-06/Personal_CompVis_Projects) · [`Relational Databases`](https://github.com/Billy-06/HubitableAPI) · [`Kaggle Datasets`](https://github.com/Billy-06/Personal_CompVis_Projects) · [`Research Datasets`](https://github.com/Billy-06/GloVe-Embeddings)
 
 ## Background
 
