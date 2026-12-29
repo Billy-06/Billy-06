@@ -14,6 +14,8 @@ I build AI products end to end — from model experiments and LLM agent tooling 
 
 ## Skills & tools
 
+Disclaimer: Some of the projects listed below are private and may require special permissions for viewing.
+
 **Languages**  
 [`C++`](https://github.com/Billy-06/CPPThreading_N_MultiProcessing) · [`Python`](https://github.com/Billy-06/kazini-cluster) · [`JavaScript`](https://github.com/Billy-06/EmotionDetection) · [`HTML`](https://github.com/Billy-06/turtlers_angular_frontend) · [`CSS`](https://github.com/Billy-06/turtlers_angular_frontend) · [`SQL`](https://github.com/Billy-06/HubitableAPI)
 
